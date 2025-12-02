@@ -40,6 +40,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.lottie)
     implementation(libs.swiperefreshlayout)
     implementation(libs.glide)
     annotationProcessor(libs.compiler)
